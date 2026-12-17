@@ -20,11 +20,11 @@ terraform {
   required_providers {
     google = {
       source  = "hashicorp/google"
-      version = ">= 3.53, < 8"
+      version = ">= 3.53, < 9"
     }
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-service-accounts:simple-sa/v4.6.0"
+    module_name = "blueprints/terraform/terraform-google-service-accounts:simple-sa/v5.1.0"
   }
 }

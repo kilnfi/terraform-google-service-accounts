@@ -20,11 +20,15 @@ terraform {
 
     google = {
       source  = "hashicorp/google"
-      version = ">= 3.53, < 8"
+      version = ">= 3.53, < 9"
     }
     archive = {
       source  = "hashicorp/archive"
       version = ">= 2.2"
+    }
+    time = {
+      source  = "hashicorp/time"
+      version = ">= 0.9"
     }
     local = {
       source  = "hashicorp/local"
@@ -33,7 +37,7 @@ terraform {
   }
 
   provider_meta "google" {
-    module_name = "blueprints/terraform/terraform-google-service-accounts:key-distributor/v4.6.0"
+    module_name = "blueprints/terraform/terraform-google-service-accounts:key-distributor/v5.1.0"
   }
 
 }

@@ -7,6 +7,37 @@ The format is based on
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.1.0](https://github.com/terraform-google-modules/terraform-google-service-accounts/compare/v5.0.0...v5.1.0) (2026-09-22)
+
+
+### Features
+
+* **deps:** Update Terraform google to v8 ([#208](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/208)) ([3f2100b](https://github.com/terraform-google-modules/terraform-google-service-accounts/commit/3f2100b3ed6c5d8e7785089f1c67587974cb6df5))
+
+## [5.0.0](https://github.com/terraform-google-modules/terraform-google-service-accounts/compare/v4.7.0...v5.0.0) (2026-09-10)
+
+
+### ⚠ BREAKING CHANGES
+
+* failing CI tests ([#209](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/209))
+
+### Features
+
+* add connection with dataproc-cluster ([#201](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/201)) ([509ad92](https://github.com/terraform-google-modules/terraform-google-service-accounts/commit/509ad92c0aa1144835475b7dc8a29dc71facd0c5))
+* add connection with valkey cluster and redis cluster ([#207](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/207)) ([f5e322d](https://github.com/terraform-google-modules/terraform-google-service-accounts/commit/f5e322df86916e044d8d62343512866ad230c54c))
+
+
+### Bug Fixes
+
+* failing CI tests ([#209](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/209)) ([55ade0d](https://github.com/terraform-google-modules/terraform-google-service-accounts/commit/55ade0dc8d1337c7c8a7742884313ecc2598f995))
+
+## [4.7.0](https://github.com/terraform-google-modules/terraform-google-service-accounts/compare/v4.6.0...v4.7.0) (2026-01-17)
+
+
+### Features
+
+* add connection to artifact-registry ([#191](https://github.com/terraform-google-modules/terraform-google-service-accounts/issues/191)) ([3643b53](https://github.com/terraform-google-modules/terraform-google-service-accounts/commit/3643b539db2173e1afab552f05128350b7ad9961))
+
 ## [4.6.0](https://github.com/terraform-google-modules/terraform-google-service-accounts/compare/v4.5.4...v4.6.0) (2025-09-10)
 
 
